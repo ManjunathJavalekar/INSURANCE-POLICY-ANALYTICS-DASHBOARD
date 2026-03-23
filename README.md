@@ -1,0 +1,1 @@
+Built an Insurance Policy Analytics Dashboard using Excel, Power BI, and Tableau to uncover insights on policy sales, claims, and customer behavior. Applied data cleaning and modeling to track KPIs like premium trends, claim ratios, and retention, enabling smarter, data-driven business decisions.
